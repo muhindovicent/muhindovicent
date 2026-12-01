@@ -61,14 +61,14 @@ I aim to document what is implemented, what is still in development, and what ha
   <img src="https://skillicons.dev/icons?i=vscode,linux,windows,postman,postgres,mysql,vercel,render&perline=8" alt="VS Code, Linux, Windows, Postman, PostgreSQL, MySQL, Vercel and Render" />
 </p>
 
-## Most Used Languages
+## Languages Used
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,html&theme=dark" alt="JavaScript, TypeScript, Python and HTML" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css,postgres&theme=dark&perline=7" alt="JavaScript, TypeScript, Python, Java, HTML, CSS and SQL with PostgreSQL" />
 </p>
 
 <p align="center">
-  <sub>Languages represented across my public project repositories. Icons identify the languages; they are not a skill-level rating.</sub>
+  <sub>JavaScript · TypeScript · Python · Java · HTML · CSS · SQL (PostgreSQL)</sub>
 </p>
 
 ## GitHub activity
