@@ -30,7 +30,7 @@ def get_json(url):
 repositories = []
 page = 1
 while True:
-    url = f"https://api.github.com/users/{OWNER}/repos?type=owner&visibility=all&per_page=100&page={page}"
+    url = f"https://api.github.com/user/repos?affiliation=owner&visibility=all&per_page=100&page={page}"
     batch = get_json(url)
     if not batch:
         break
