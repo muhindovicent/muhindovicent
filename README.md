@@ -64,7 +64,7 @@ I aim to document what is implemented, what is still in development, and what ha
 ## Languages Used
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css,postgres&theme=dark&perline=7" alt="JavaScript, TypeScript, Python, Java, HTML, CSS and SQL with PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css,postgres&perline=7" alt="JavaScript, TypeScript, Python, Java, HTML, CSS and SQL with PostgreSQL" />
 </p>
 
 <p align="center">
