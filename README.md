@@ -61,11 +61,20 @@ I aim to document what is implemented, what is still in development, and what ha
   <img src="https://skillicons.dev/icons?i=vscode,linux,windows,postman,postgres,mysql,vercel,render&perline=8" alt="VS Code, Linux, Windows, Postman, PostgreSQL, MySQL, Vercel and Render" />
 </p>
 
+## Most Used Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,html&theme=dark" alt="JavaScript, TypeScript, Python and HTML" />
+</p>
+
+<p align="center">
+  <sub>Languages represented across my public project repositories. Icons identify the languages; they are not a skill-level rating.</sub>
+</p>
+
 ## GitHub activity
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=muhindovicent&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub contribution and repository statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhindovicent&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages on GitHub" />
 </p>
 
 <p align="center">
