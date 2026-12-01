@@ -58,7 +58,7 @@ I aim to document what is implemented, what is still in development, and what ha
 ## Tools and technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,linux,windows,postman,postgresql,mysql,vercel,render&perline=8" alt="VS Code, Linux, Windows, Postman, PostgreSQL, MySQL, Vercel and Render" />
+  <img src="https://skillicons.dev/icons?i=vscode,linux,windows,postman,postgres,mysql,vercel,render&perline=8" alt="VS Code, Linux, Windows, Postman, PostgreSQL, MySQL, Vercel and Render" />
 </p>
 
 ## GitHub activity
