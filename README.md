@@ -65,13 +65,13 @@ I aim to document what is implemented, what is still in development, and what ha
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhindovicent&layout=normal&langs_count=10&custom_title=Languages%20Used&theme=tokyonight&hide_border=true&size_weight=0.5&count_weight=0.5"
-    alt="Programming language distribution across public repositories"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhindovicent&layout=normal&theme=tokyonight&hide_border=true&custom_title=Languages%20Used&langs_count=10&size_weight=0.5&count_weight=0.5"
+    alt="Programming language distribution across public, non-forked repositories"
   />
 </p>
 
 <p align="center">
-  <sub>Percentages are calculated from code size and repository count across eligible public, non-fork repositories. This is a repository distribution metric, not a measure of skill or every language ever used.</sub>
+  <sub>Percentages reflect code volume and repository distribution in public, non-forked repositories. They indicate repository composition, not proficiency.</sub>
 </p>
 
 ## GitHub activity
