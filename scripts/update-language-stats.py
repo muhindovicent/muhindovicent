@@ -67,7 +67,7 @@ icons = {
     "HTML": "html", "CSS": "css", "PHP": "php", "Ruby": "ruby",
     "Go": "go", "Rust": "rust", "C": "c", "C++": "cpp", "C#": "cs",
     "Swift": "swift", "Kotlin": "kotlin", "Dart": "dart", "R": "r",
-    "Shell": "bash", "Dockerfile": "docker", "Vue": "vue", "Svelte": "svelte",
+    "Shell": "bash", "Dockerfile": "docker", "SQL": "postgres", "PLpgSQL": "postgres", "Vue": "vue", "Svelte": "svelte",
 }
 rows = [
     "| Language | Share of code | Distribution |",
