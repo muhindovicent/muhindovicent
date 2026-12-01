@@ -63,16 +63,11 @@ I aim to document what is implemented, what is still in development, and what ha
 
 ## Languages Used
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhindovicent&layout=normal&theme=tokyonight&hide_border=true&custom_title=Languages%20Used&langs_count=10&size_weight=0.5&count_weight=0.5"
-    alt="Programming language distribution across public, non-forked repositories"
-  />
-</p>
+This matrix aggregates GitHub's detected language byte counts across **all repositories owned by this account**, including private repositories and forks. It is refreshed monthly through GitHub Actions.
 
-<p align="center">
-  <sub>Percentages reflect code volume and repository distribution in public, non-forked repositories. They indicate repository composition, not proficiency.</sub>
-</p>
+<!-- LANGUAGE-MATRIX:START -->
+> **Initial setup required:** Add a fine-grained personal access token as the repository Actions secret `GH_STATS_TOKEN`, with **Metadata: read-only** access to all repositories. Then run **Actions → Update language matrix → Run workflow**. The matrix will populate after the first successful run.
+<!-- LANGUAGE-MATRIX:END -->
 
 ## GitHub activity
 
