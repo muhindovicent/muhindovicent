@@ -64,11 +64,14 @@ I aim to document what is implemented, what is still in development, and what ha
 ## Languages Used
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,java,html,css,postgres&perline=7" alt="JavaScript, TypeScript, Python, Java, HTML, CSS and SQL with PostgreSQL" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhindovicent&layout=normal&langs_count=10&custom_title=Languages%20Used&theme=tokyonight&hide_border=true&size_weight=0.5&count_weight=0.5"
+    alt="Programming language distribution across public repositories"
+  />
 </p>
 
 <p align="center">
-  <sub>JavaScript · TypeScript · Python · Java · HTML · CSS · SQL (PostgreSQL)</sub>
+  <sub>Percentages are calculated from code size and repository count across eligible public, non-fork repositories. This is a repository distribution metric, not a measure of skill or every language ever used.</sub>
 </p>
 
 ## GitHub activity
